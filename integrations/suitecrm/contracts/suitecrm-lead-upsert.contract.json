@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "SuiteCrmLeadUpsert",
+  "type": "object",
+  "required": ["phone", "source", "externalEventId"],
+  "properties": {
+    "phone": { "type": "string" },
+    "name": { "type": "string" },
+    "email": { "type": "string" },
+    "source": { "type": "string", "const": "whatsapp_non_official" },
+    "externalEventId": { "type": "string" },
+    "summary": { "type": "string" }
+  }
+}

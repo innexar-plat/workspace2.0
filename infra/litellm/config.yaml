@@ -1,0 +1,9 @@
+model_list:
+  - model_name: default-chat
+    litellm_params:
+      model: ${LITELLM_DEFAULT_MODEL}
+      api_key: ${LITELLM_PROVIDER_API_KEY}
+
+litellm_settings:
+  drop_params: true
+  set_verbose: false

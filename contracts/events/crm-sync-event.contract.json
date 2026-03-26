@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CrmSyncEvent",
+  "type": "object",
+  "required": ["externalEventId", "eventType", "tenantId", "timestamp"],
+  "properties": {
+    "externalEventId": { "type": "string" },
+    "eventType": { "type": "string" },
+    "tenantId": { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "payload": { "type": "object" }
+  }
+}
